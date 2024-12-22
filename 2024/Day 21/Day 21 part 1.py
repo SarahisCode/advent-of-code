@@ -13,11 +13,6 @@ def find_index(thing, grid):
             if char == thing:
                 return (fpos, spos)
 
-#what the heck why are there 3 layers
-
-
-#the can't go over empty space condition is problematic
-#since it kind of screws up our possiblities
 def move(direction, position):
     if direction == "^":
         return (position[0]-1, position[1])
@@ -107,18 +102,11 @@ for line in input_lines:
                 path_choices = deepcopy(new_path_choices)
             all_path_choices = all_path_choices + path_choices
         path_choices = deepcopy(all_path_choices)
-        print([len(path) for path in path_choices])
         
     min_len = min(len(path) for path in path_choices)
+    print(min_len)
     to_enter_num = int(line.strip()[:-1])
     to_add = to_enter_num*min_len
     ans += to_add
-    #only 456A is wrong, but I don't know why
-    #I dunno why they're all the same length
-    #test time
-    #trying to figure out how to do 0th+0th, 0th+1st, ...
-#part 2 is going to suck, unless its "oh, there's a hundred directional pads"
-#then my code hopefully won't explode
-#maybe they'll change the layout?
 print(ans)
 
