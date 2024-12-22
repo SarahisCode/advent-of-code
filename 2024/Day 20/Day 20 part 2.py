@@ -19,9 +19,6 @@ def find_path(pos, path, grid):
         if len(path) > 1:
             if path[-2] == new_pos:
                 continue
-        #sound is off because of call
-        #why is it going back and forth
-        #-2 because -1 is current position
         next_state = grid[new_pos[0]][new_pos[1]]
         if next_state == "E":
             new_path = list.copy(path)
