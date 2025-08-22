@@ -1,0 +1,13 @@
+{
+    "files.associations": {
+        "xstring": "cpp",
+        "vector": "cpp",
+        "cstdlib": "cpp",
+        "complex": "cpp",
+        "map": "cpp",
+        "iosfwd": "cpp",
+        "string": "cpp",
+        "xutility": "cpp",
+        "iostream": "cpp"
+    }
+}
